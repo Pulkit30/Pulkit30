@@ -82,7 +82,6 @@ I am a **Senior Full Stack Engineer** with **5+ years of experience** building s
 
 Let's discuss distributed architecture, full-stack ecosystems, or deep tech!
 
-* 💼 **LinkedIn:** [pulkit-sharma-055533b8](https://www.linkedin.com/in/pulkit-sharma-055533b8/)
-* 🌐 **Website:** [ScoutPrism](https://www.scoutprism.com)
+
 
 ✨ *“Always building, always exploring.”*
