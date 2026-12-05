@@ -1,9 +1,5 @@
 # Hi 👋, I'm Pulkit!
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/pulkit-sharma-055533b8/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.scoutprism.com"><img src="https://img.shields.io/badge/ScoutPrism-FF5733?style=for-the-badge&logo=explore&logoColor=white" alt="ScoutPrism" /></a>
-</p>
 
 ---
 
